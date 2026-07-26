@@ -22,12 +22,12 @@ export function Header() {
           : "bg-white/60 backdrop-blur-md"
       }`}
     >
-      <div className="container-wide flex items-center justify-between h-20 md:h-24">
-        <Link to="/" className="flex items-center gap-2.5 group" onClick={() => setOpen(false)}>
-          <span className="w-10 h-10 md:w-12 md:h-12 rounded-xl bg-gradient-to-br from-primary to-primary-glow text-white flex items-center justify-center shadow-[var(--shadow-card)] group-hover:scale-105 transition-transform">
+      <div className="container-wide flex items-center justify-between gap-4 h-20 md:h-24">
+        <Link to="/" className="flex items-center gap-2.5 group shrink-0" onClick={() => setOpen(false)}>
+          <span className="w-10 h-10 md:w-12 md:h-12 shrink-0 rounded-xl bg-gradient-to-br from-primary to-primary-glow text-white flex items-center justify-center shadow-[var(--shadow-card)] group-hover:scale-105 transition-transform">
             <Snowflake className="w-6 h-6 md:w-7 md:h-7" strokeWidth={2.5} />
           </span>
-          <span className="flex flex-col leading-none">
+          <span className="flex flex-col leading-none whitespace-nowrap">
             <span className="font-display font-extrabold text-xl md:text-2xl tracking-tight text-ink">
               Cooling <span className="text-primary">Expert's</span>
             </span>
@@ -37,13 +37,13 @@ export function Header() {
           </span>
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-1">
+        <nav className="hidden lg:flex items-center gap-1 flex-1 justify-center min-w-0">
           {nav.map((item) => (
             <Link
               key={item.to}
               to={item.to}
               activeOptions={{ exact: item.to === "/" }}
-              className="px-3 py-2 text-sm font-medium text-foreground/80 rounded-md hover:text-primary hover:bg-accent transition-colors"
+              className="px-3 py-2 text-sm font-medium text-foreground/80 rounded-md hover:text-primary hover:bg-accent transition-colors whitespace-nowrap"
               activeProps={{ className: "text-primary bg-accent" }}
             >
               {item.label}
@@ -51,12 +51,14 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="hidden md:flex items-center gap-3">
-          <a href={site.phoneHref} className="flex items-center gap-2 text-sm font-semibold text-primary hover:text-primary-glow">
+
+        <div className="hidden md:flex items-center gap-3 shrink-0">
+          <a href={site.phoneHref} className="flex items-center gap-2 text-sm font-semibold text-primary hover:text-primary-glow whitespace-nowrap">
             <Phone className="w-4 h-4" /> {site.phone}
           </a>
-          <Link to="/contact" className="btn-primary text-sm !py-2 !px-4">Book Service</Link>
+          <Link to="/contact" className="btn-primary text-sm !py-2 !px-4 whitespace-nowrap">Book Service</Link>
         </div>
+
 
         <button
           className="lg:hidden p-2 rounded-md hover:bg-accent"

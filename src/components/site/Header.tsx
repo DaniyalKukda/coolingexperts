@@ -29,10 +29,10 @@ export function Header() {
           </span>
           <span className="flex flex-col leading-none">
             <span className="font-display font-extrabold text-xl md:text-2xl tracking-tight text-ink">
-              Cooling <span className="text-primary">Expert</span>
+              Cooling <span className="text-primary">Expert's</span>
             </span>
             <span className="text-[10px] md:text-[11px] font-semibold tracking-[0.18em] uppercase text-muted-foreground mt-1">
-              HVAC · Refrigeration
+              HVAC · SYSTEM
             </span>
           </span>
         </Link>

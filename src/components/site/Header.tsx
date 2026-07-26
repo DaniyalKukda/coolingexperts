@@ -22,20 +22,21 @@ export function Header() {
           : "bg-white/60 backdrop-blur-md"
       }`}
     >
-      <div className="container-wide flex items-center justify-between gap-4 h-20 md:h-24">
-        <Link to="/" className="flex items-center gap-2.5 group shrink-0" onClick={() => setOpen(false)}>
-          <span className="w-10 h-10 md:w-12 md:h-12 shrink-0 rounded-xl bg-gradient-to-br from-primary to-primary-glow text-white flex items-center justify-center shadow-[var(--shadow-card)] group-hover:scale-105 transition-transform">
-            <Snowflake className="w-6 h-6 md:w-7 md:h-7" strokeWidth={2.5} />
+      <div className="container-wide flex items-center justify-between gap-4 h-16 md:h-18">
+        <Link to="/" className="flex items-center gap-2 group shrink-0" onClick={() => setOpen(false)}>
+          <span className="w-9 h-9 md:w-10 md:h-10 shrink-0 rounded-lg bg-gradient-to-br from-primary to-primary-glow text-white flex items-center justify-center shadow-[var(--shadow-card)] group-hover:scale-105 transition-transform">
+            <Snowflake className="w-5 h-5 md:w-5 md:h-5" strokeWidth={2.5} />
           </span>
           <span className="flex flex-col leading-none whitespace-nowrap">
-            <span className="font-display font-extrabold text-xl md:text-2xl tracking-tight text-ink">
+            <span className="font-display font-extrabold text-lg md:text-lg tracking-tight text-ink">
               Cooling <span className="text-primary">Expert's</span>
             </span>
-            <span className="text-[10px] md:text-[11px] font-semibold tracking-[0.18em] uppercase text-muted-foreground mt-1">
+            <span className="text-[9px] md:text-[10px] font-semibold tracking-[0.18em] uppercase text-muted-foreground mt-0.5">
               HVAC · SYSTEM
             </span>
           </span>
         </Link>
+
 
         <nav className="hidden lg:flex items-center gap-1 flex-1 justify-center min-w-0">
           {nav.map((item) => (

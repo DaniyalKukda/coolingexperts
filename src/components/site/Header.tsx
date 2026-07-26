@@ -52,12 +52,13 @@ export function Header() {
         </nav>
 
 
-        <div className="hidden md:flex items-center gap-3">
-          <a href={site.phoneHref} className="flex items-center gap-2 text-sm font-semibold text-primary hover:text-primary-glow">
+        <div className="hidden md:flex items-center gap-3 shrink-0">
+          <a href={site.phoneHref} className="flex items-center gap-2 text-sm font-semibold text-primary hover:text-primary-glow whitespace-nowrap">
             <Phone className="w-4 h-4" /> {site.phone}
           </a>
-          <Link to="/contact" className="btn-primary text-sm !py-2 !px-4">Book Service</Link>
+          <Link to="/contact" className="btn-primary text-sm !py-2 !px-4 whitespace-nowrap">Book Service</Link>
         </div>
+
 
         <button
           className="lg:hidden p-2 rounded-md hover:bg-accent"

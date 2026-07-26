@@ -1,7 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { Menu, Phone, X } from "lucide-react";
-import logo from "@/assets/logo.png";
+import { Menu, Phone, Snowflake, X } from "lucide-react";
 import { nav, site } from "@/data/site";
 
 export function Header() {
@@ -24,8 +23,18 @@ export function Header() {
       }`}
     >
       <div className="container-wide flex items-center justify-between h-20 md:h-24">
-        <Link to="/" className="flex items-center gap-2" onClick={() => setOpen(false)}>
-          <img src={logo} alt="Cooling Expert logo" className="h-14 md:h-20 w-auto" width={280} height={100} />
+        <Link to="/" className="flex items-center gap-2.5 group" onClick={() => setOpen(false)}>
+          <span className="w-10 h-10 md:w-12 md:h-12 rounded-xl bg-gradient-to-br from-primary to-primary-glow text-white flex items-center justify-center shadow-[var(--shadow-card)] group-hover:scale-105 transition-transform">
+            <Snowflake className="w-6 h-6 md:w-7 md:h-7" strokeWidth={2.5} />
+          </span>
+          <span className="flex flex-col leading-none">
+            <span className="font-display font-extrabold text-xl md:text-2xl tracking-tight text-ink">
+              Cooling <span className="text-primary">Expert</span>
+            </span>
+            <span className="text-[10px] md:text-[11px] font-semibold tracking-[0.18em] uppercase text-muted-foreground mt-1">
+              HVAC · Refrigeration
+            </span>
+          </span>
         </Link>
 
         <nav className="hidden lg:flex items-center gap-1">

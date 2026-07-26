@@ -38,13 +38,13 @@ export function Header() {
         </Link>
 
 
-        <nav className="hidden lg:flex items-center gap-1 flex-1 justify-center min-w-0">
+        <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1 min-w-0">
           {nav.map((item) => (
             <Link
               key={item.to}
               to={item.to}
               activeOptions={{ exact: item.to === "/" }}
-              className="px-3 py-2 text-sm font-medium text-foreground/80 rounded-md hover:text-primary hover:bg-accent transition-colors whitespace-nowrap"
+              className="px-2 xl:px-3 py-2 text-sm font-medium text-foreground/80 rounded-md hover:text-primary hover:bg-accent transition-colors whitespace-nowrap"
               activeProps={{ className: "text-primary bg-accent" }}
             >
               {item.label}
@@ -54,10 +54,11 @@ export function Header() {
 
 
         <div className="hidden md:flex items-center gap-3 shrink-0">
-          <a href={site.phoneHref} className="flex items-center gap-2 text-sm font-semibold text-primary hover:text-primary-glow whitespace-nowrap">
+          <a href={site.phoneHref} className="hidden xl:flex items-center gap-2 text-sm font-semibold text-primary hover:text-primary-glow whitespace-nowrap">
             <Phone className="w-4 h-4" /> {site.phone}
           </a>
           <Link to="/contact" className="btn-primary text-sm !py-2 !px-4 whitespace-nowrap">Book Service</Link>
+
         </div>
 
 

@@ -1,7 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { Menu, Phone, X } from "lucide-react";
-import logo from "@/assets/logo.png";
+import { Menu, Phone, Snowflake, X } from "lucide-react";
 import { nav, site } from "@/data/site";
 
 export function Header() {

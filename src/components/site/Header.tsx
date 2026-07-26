@@ -23,9 +23,9 @@ export function Header() {
           : "bg-white/60 backdrop-blur-md"
       }`}
     >
-      <div className="container-wide flex items-center justify-between h-16 md:h-20">
+      <div className="container-wide flex items-center justify-between h-20 md:h-24">
         <Link to="/" className="flex items-center gap-2" onClick={() => setOpen(false)}>
-          <img src={logo} alt="Cooling Expert logo" className="h-9 md:h-11 w-auto" width={220} height={80} />
+          <img src={logo} alt="Cooling Expert logo" className="h-14 md:h-20 w-auto" width={280} height={100} />
         </Link>
 
         <nav className="hidden lg:flex items-center gap-1">

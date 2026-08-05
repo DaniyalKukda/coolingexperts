@@ -12,4 +12,9 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  // Without this, the build falls back to the "cloudflare-module" default target, which
+  // produces no Netlify function or _redirects fallback — every route 404s on deploy.
+  nitro: {
+    preset: "netlify",
+  },
 });
